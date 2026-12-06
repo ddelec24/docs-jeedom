@@ -53,6 +53,7 @@
   - Un message identique au précédent déclenche bien un nouvel événement.
   - Les messages longs contenant des accents ou des emojis ne sont plus coupés au milieu d'un caractère.
   - Correction de l'affichage de la page de l'équipement quand le service est arrêté.
+  - Les groupes quittés sur le téléphone ne sont plus synchronisés, et leur équipement est supprimé à la synchronisation suivante. Plus besoin d'attendre que Signal les oublie.  
 
 # Version du 22/11/2026  
   - Mise à jour du client signal-cli-rest en version 0.102. Fix une vulnérabilité! mise à jour importante à effectuer dès que possible.  
