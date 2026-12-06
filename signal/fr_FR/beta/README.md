@@ -96,7 +96,8 @@ Cliquez simplement sur les flêches en cercle et ils apparaîtront.
 
 Là où on peut avoir plus de possibilités, c'est bien dans les scénarios. Voici quelques exemples simples:  
 
-![image](https://user-images.githubusercontent.com/3704897/185191241-bd9b8230-702c-431f-ab74-66cd14ffbb2e.png) 
+<img width="1334" height="364" alt="image" src="https://github.com/user-attachments/assets/0ac5fd51-cfe1-450d-846f-1d76759d5fd7" />
+
 
 Sélectionnez la commande action qui va envoyer le message (et donc le numéro qui sera utilisé en tant qu'expéditeur), mettez votre message et le numéro qui doit recevoir le message (Attention il doit aussi exister dans le plugin et être actif!).  
 Vous pouvez aussi l'envoyer à un groupe ou un de vos contacts, voir section précédente pour synchroniser.  
@@ -106,16 +107,18 @@ Dans le cadre d'une pièce-jointe. vous pouvez utiliser une variable, un tag, un
 Dans ma capture ci-dessus, je recevrais un screenshot de ma caméra.  
   
 Une autre méthode fonctionnelle et plus facile, c'est de rajouter une action et mettre la commande "Enregistrer" du plugin caméra:  
-![image](https://user-images.githubusercontent.com/3704897/212467264-11f8b356-c86a-4407-8c06-2cd3d88fa92a.png)  
+<img width="1102" height="358" alt="image" src="https://github.com/user-attachments/assets/cc6f52fa-ccec-46e8-91ff-df4d8c440e80" />  
+
 La seule limitation de cette méthode étant qu'on ne peut pas envoyer à un groupe Signal.
 Ca doit potentiellement fonctionner avec les autres plugins qui ont une fonction d'envoi de fichiers, me remonter l'information si c'est pas le cas.
   
 Si vous souhaitez envoyer un flux RTSP directement, vous pouvez le faire aussi avec l'envoi de fichier, mais en spécifiant dans le nom de fichier la variable rtspVideo. (le flux envoyé va durer 10 secondes). L'exemple ci-après sera plus parlant:  
-![image](https://user-images.githubusercontent.com/3704897/224321135-55e7a89e-81a8-48e3-ade2-f57291482568.png)  
+<img width="1338" height="175" alt="image" src="https://github.com/user-attachments/assets/de12c119-e488-47bb-a979-88fa7598225e" />  
+
 L'url que je donne correspond à ma caméra, il faudra bien entendu adapter à votre matériel.  
 
 En intéraction, on peut faire un système de Ask ou comme ceci:  
-![image](https://user-images.githubusercontent.com/3704897/184937800-e43b6364-cf2b-4e0d-b34c-4b7d43de3283.png)  
+<img width="1337" height="157" alt="image" src="https://github.com/user-attachments/assets/68c0054a-6da4-42b9-8105-61e4223f4fa6" />  
 
 Votre déclencheur sera là votre commande de message reçu. Vous pouvez répondre dans la foulée à votre smartphone!  
 
