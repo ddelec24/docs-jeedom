@@ -47,6 +47,7 @@
   - Plugin traduit en anglais, espagnol, italien, russe, portugais et allemand.
   - Désinstaller le plugin supprime aussi son container Docker.
   - Licence passée en GPL v3.
+  - Scénario : nouvelle option **Mise en forme** (décochée par défaut) dans les actions d'envoi de message et de fichier, pour écrire en **gras**, *italique*, ~barré~, `monospace` ou ||spoiler|| (syntaxe rappelée au survol du point d'interrogation)
 
 ## Corrections
   - Erreur JavaScript `listSignalGroups` à l'ouverture d'un équipement nouvellement créé.
