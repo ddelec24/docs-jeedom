@@ -5,6 +5,55 @@
 >    
 > S'il n'y a pas d'information sur la mise à jour, c'est que celle-ci concerne uniquement de la mise à jour de documentation, de traduction ou de texte.  
 
+ # Version du 06/12/2026
+
+> **⚠️ À LIRE AVANT DE METTRE À JOUR**
+>
+> - **Debian 12 minimum (Debian 13 supportée) et Jeedom 4.4 minimum.** Sur Debian 10 ou 11, le plugin ne pourra plus être activé : ne faites pas cette mise à jour.
+> - **Mise à jour de sécurité importante**, à effectuer dès que possible (voir « Sécurité » ci-dessous).
+
+## Actions à faire après la mise à jour
+  1. **Relancer les dépendances** depuis la page de configuration du plugin. Elles ont changé : `ffmpeg` est ajouté (nécessaire pour l'envoi de flux RTSP), et les modules Node du démon sont allégés.
+  2. **Vérifier le service de communication avec l'API.** Le container est recréé automatiquement lors de la mise à jour, pour passer à la nouvelle configuration exigée par signal-cli-rest-api 0.102. Si l'« Etat du service API » n'est pas vert, cliquez sur **Installation/Réinstallation du service** et patientez. Vos numéros et votre configuration Signal sont conservés.
+  3. Le démon redémarre de lui-même. Il n'est plus nécessaire de le relancer à la main après l'ajout d'un numéro.
+
+## Sécurité
+  - Correction de failles permettant, dans certains cas, l'exécution de commandes sur la box à partir du contenu d'un message (par exemple un scénario qui renvoie un message reçu). Les appels à l'API ne passent plus par le shell.
+  - L'API Signal n'est plus accessible depuis le réseau local, seulement depuis la box elle-même. Auparavant, n'importe quel appareil du réseau pouvait utiliser l'API sans authentification, y compris pour lier un appareil à votre compte.
+  - Le QR code de liaison est maintenant affiché directement par le plugin, dans une fenêtre.
+  - Protection contre l'injection de code HTML ou JavaScript via les noms de groupes, de contacts ou d'expéditeurs.
+
+## Changements de comportement (régressions possibles)
+  - **Le mode de réception n'est plus réglable** : il est choisi automatiquement.
+    - **Box 64 bits (x64, ARM 64)** : réception en temps réel pour **tous** les numéros (mode json-rpc-native, moins gourmand). Le choix du « numéro en écoute » disparaît.
+    - **ARM 32 bits** : plus de réception en temps réel. Les messages sont récupérés une fois par jour. Ceux qui avaient activé la réception en temps réel sur ce type de box la perdent.
+  - Paramètres supprimés de la configuration : « Réception des messages », « Numéro en écoute », « Port socket interne » et « Cycle ».
+  - L'API n'est plus joignable depuis un autre appareil du réseau (par exemple un `curl` lancé depuis un PC vers `IP_jeedom:8099`). Il faut passer par la box en SSH.
+  - **Message reçu** : les accents ne sont plus encodés (`Allumé` au lieu de `Allum&eacute;`). Adaptez les scénarios qui comparaient la version encodée.
+  - **Expéditeur avec numéro masqué** (confidentialité du numéro activée dans Signal) : la commande « Numéro de l'expéditeur » reste vide. Dans « Message brut reçu », la clé `sourceNumber` est alors remplacée par `sourceUuid`.
+  - Les messages, noms et messages bruts sont limités à 127 caractères, la taille maximale de l'historique Jeedom (115 caractères auparavant pour les messages).
+  - Les apostrophes et guillemets sont envoyés tels quels. Auparavant, l'apostrophe était remplacée par `’`.
+
+## Améliorations
+  - Compatibilité avec signal-cli-rest-api 0.102 (fonctionnement sans droits root).
+  - Un numéro peut être enregistré ou lié pendant que la réception en temps réel est active : plus besoin de jongler entre les modes.
+  - Un numéro peut être supprimé même quand la réception en temps réel est active.
+  - Le démon se reconnecte automatiquement à l'API en cas de coupure.
+  - Un indicateur d'attente s'affiche pendant l'installation du service.
+  - L'encart « Démon » est masqué quand le démon n'est pas nécessaire (ARM 32 bits ou aucun numéro configuré), pour ne plus afficher un « NOK » trompeur.
+  - Le nom de l'expéditeur reprend le nom saisi dans votre liste de contacts quand Signal ne le fournit pas.
+  - Plugin traduit en anglais, espagnol, italien, russe, portugais et allemand.
+  - Désinstaller le plugin supprime aussi son container Docker.
+  - Licence passée en GPL v3.
+
+## Corrections
+  - Erreur JavaScript `listSignalGroups` à l'ouverture d'un équipement nouvellement créé.
+  - En réception quotidienne (ARM 32 bits), tous les messages en attente sont traités, et plus seulement le dernier.
+  - Le nom de l'expéditeur est toujours mis à jour (auparavant, celui du message précédent pouvait rester affiché).
+  - Un message identique au précédent déclenche bien un nouvel événement.
+  - Les messages longs contenant des accents ou des emojis ne sont plus coupés au milieu d'un caractère.
+  - Correction de l'affichage de la page de l'équipement quand le service est arrêté.
+
 # Version du 22/11/2026  
   - Mise à jour du client signal-cli-rest en version 0.102. Fix une vulnérabilité! mise à jour importante à effectuer dès que possible.  
   Merci de relancer le service dans la page de configuration pour que ce changement soit pris en compte.  
