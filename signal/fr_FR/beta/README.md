@@ -5,7 +5,7 @@
 ## Présentation
 
 Ce plugin a pour but de communiquer via la messagerie Signal.  
-Vous pouvez ainsi recevoir des notifications directement sur votre smartphone équipé de l'application Signal. La récupération des messages est aussi activable (elle demande un peu plus de ressources, mais les tests sur un Raspberry pi3b+ montrent que c'est presque instantané).
+Vous pouvez ainsi recevoir des notifications directement sur votre smartphone équipé de l'application Signal. La récupération des messages est aussi activable (en temps réel sauf sur les architectures ARM 32bits où il faut un cron, les rasbperry 3b+ par exemple. Se référer à la fiche technique du matériel utilisé pour le serveur jeedom)
   
     
 ## Prérequis
