@@ -23,7 +23,8 @@ La première fois, il vous faudra votre ou vos smartphones pour une autorisation
 
 Il faut commencer par installer les dépendances.  
 
-![image](https://user-images.githubusercontent.com/3704897/189480719-58cb838a-2fdf-49fd-9d23-9b3416b51627.png)  
+<img width="1297" height="689" alt="image" src="https://github.com/user-attachments/assets/331a1abd-3ec4-41fc-914c-fb5e60576faa" />
+  
   
 Si vous voyez un encart rouge vous disant que *le service docker* n'est pas actif, c'est que le système n'a pas fini de s'initialiser. Merci de patienter et rafraichir la page jusqu'à ce qu'il disparaisse. Si il reste, pensez à **redémarrer votre machine**! Sinon merci de consulter la FAQ en bas de la documentation.  
   
@@ -37,16 +38,19 @@ C'est seulement si vous avez déjà un service qui utilise ces mêmes ports ou q
   
 Maintenant que vous avez activé le service et qu'il est opérationnel dans la configuration du plugin, il vous faut créer un nouvel équipement via "*Ajouter un numéro*" et associer votre appareil.  
 
-![image](https://user-images.githubusercontent.com/3704897/189481045-8e24d32a-bad5-491a-9d22-42374ee1823e.png)  
+<img width="964" height="399" alt="image" src="https://github.com/user-attachments/assets/6c33dfa2-1888-4dfe-a564-33d0b9d1edac" />
+
 
 Comme montré sur l'image ci-dessus, il faut saisir votre numéro au format international!
 le plus simple est d'aller le récupérer sur votre téléphone, dans votre profil:  
 /!\ Saisissez le sans les espaces!  
 
-![image](https://user-images.githubusercontent.com/3704897/184930299-a86e686d-bbf9-4fdf-8896-71fc1de58185.png)  
+<img width="360" height="800" alt="Screenshot_20261206-134729" src="https://github.com/user-attachments/assets/cc5d3fed-fb00-48ef-901d-05bc83645d14" />
+
 
 **Enregistrez votre nouvel équipement**, puis cliquez sur le lien permettant l'association:  
-![image](https://user-images.githubusercontent.com/3704897/189481067-57cce93e-4062-4d76-ad54-3e1fa56b6087.png)  
+<img width="506" height="36" alt="image" src="https://github.com/user-attachments/assets/62c42dfa-51bf-4d0c-b7b8-fb3ebb887973" />
+
 
 Une page doit s'ouvrir avec un QRcode. Il est à usage unique et change à chaque fois. Prenez le smartphone ayant le numéro précédemment saisi puis dans le menu **Appareils reliés** => bouton [+] => **Scannez** puis fermez la page avec le QRcode.  
 L'association est faite. Vous pouvez actualiser la page de votre équipement après quelques secondes, la pastille doit devenir verte.  
@@ -74,17 +78,6 @@ Cliquez sur le bouton pour afficher la fenêtre Vous pouvez activer la visibilit
 
 Le bouton sauvegarder enregistre directement les changements. Il y a la croix en haut à droite lorsque vous avez terminé.  
 
-## Activation de la réception
-
-Comme on fait les choses dans l'ordre, on ne peut activer la réception dans jeedom qu'une fois qu'un numéro est associé.  
-En revenant voir dans la configuration du plugin on aura une option permettant d'avoir cette fonctionnalité:  
-  
-![image](https://user-images.githubusercontent.com/3704897/212065444-eafafa7d-b5fd-4aa6-9f67-49a2ab33b135.png)  
-
-Après avoir coché la case, vous pourrez choisir le numéro à mettre en écoute dans jeedom pour les intéractions.  
-Vous devez **sauvegarder** la configuration bien entendu, mais vous devez aussi cliquer de nouveau sur le bouton **Installation/Réinstallation du service** même si celui-ci était déjà installé et que vous aviez la pastille verte.  
-  
-Le démon devrait se relancer automatiquement.
   
 ## Utilisation sur le dashboard
 
@@ -135,11 +128,9 @@ Voilà pour l'usage classique. On peut aller plus loin et bien sûr j'attends vo
 Dans tous les cas, il faudra regarder au préalable les logs du plugin pour avoir plus d'informations. N'hésitez pas à mettre le mode debug il y aura pleins d'informations supplémentaires pour vous aider.  
   
   
-- Je ne peux pas redémarrer le démon, est-ce normal?  
- > Il faut au préalable activer la réception des messages car il n'est nécessaire que dans ce cas précis. Inutile de faire tourner un démon inutilement.  
   
 - Dois-je avoir un numéro signal dédié pour jeedom?  
- > C'est vous qui voyez. Sur votre smartphone vous pouvez intéragir en envoyant sur votre propre numéro. Signal vous dira "Note à mon intention" mais la communication se fait sans problème!  
+ > C'est vous qui voyez. Sur votre smartphone vous pouvez intéragir en envoyant sur votre propre numéro. Signal vous dira "Notes perso" mais la communication se fait sans problème!  
   
 - Lorsque je synchronise les groupes, il n'y en a aucun?  
  > Il faut d'abord sauvegarder votre équipement pour pouvoir synchroniser les groupes.  
