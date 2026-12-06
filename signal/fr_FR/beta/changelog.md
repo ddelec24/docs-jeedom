@@ -5,7 +5,7 @@
 >    
 > S'il n'y a pas d'information sur la mise à jour, c'est que celle-ci concerne uniquement de la mise à jour de documentation, de traduction ou de texte.  
 
- # Version du 06/12/2026
+# Version du 06/12/2026
 
 > **⚠️ À LIRE AVANT DE METTRE À JOUR**
 >
