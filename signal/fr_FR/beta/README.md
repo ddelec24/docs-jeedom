@@ -128,6 +128,7 @@ Votre déclencheur sera là votre commande de message reçu. Vous pouvez répond
 Pour un envoi à 2 numéros, utiliser la clé **recipients** et un tableau avec les numéros (vous pouvez aussi faire simplement une chaîne avec les numéros séparés par un point virgule, e.g: '+33600000001; +33600000002')  
 
 ```php
+$cmd = cmd::byString('#[Communications][SignalDamien][Envoi message]#');
 $cmd->execCmd(array(
   'message'    => '**Alerte** : porte ouverte',
   'recipients' => array('+33600000001', '+33600000002'),
@@ -137,6 +138,7 @@ $cmd->execCmd(array(
 Pour les groupes, il faut récupérer l'identifiant du groupe, trouvable par le petit bouton *copier* en face du groupe dans votre équipement.
 
 ```php
+$cmd = cmd::byString('#[Communications][SignalDamien][Envoi de fichier]#');
 $groupe = "group.xxxxxxx";
 $cmd->execCmd(array(
   'message'    => 'Alerte',
