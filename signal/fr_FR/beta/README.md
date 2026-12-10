@@ -140,7 +140,7 @@ Pour les groupes, il faut récupérer l'identifiant du groupe, trouvable par le 
 $groupe = "group.xxxxxxx";
 $cmd->execCmd(array(
   'message'    => 'Alerte',
-  'file'       => '/var/www/html/tmp/capture.jpg'
+  'file'       => '/var/www/html/tmp/capture.jpg',
   'recipients' => array('+33600000001', '+33600000002', $groupe)
 ));
 ```
