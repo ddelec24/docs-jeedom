@@ -5,14 +5,19 @@
 >    
 > S'il n'y a pas d'information sur la mise à jour, c'est que celle-ci concerne uniquement de la mise à jour de documentation, de traduction ou de texte.  
 
-  
-# Version du 06/12/2026  
-
-  
 > **⚠️ À LIRE AVANT DE METTRE À JOUR**
 >
 > - **Debian 12 minimum (Debian 13 supportée) et Jeedom 4.4 minimum.** Sur Debian 10 ou 11, le plugin ne pourra plus être activé : ne faites pas cette mise à jour.
-> - **Mise à jour de sécurité importante**, à effectuer dès que possible (voir « Sécurité » ci-dessous).
+> - **Mise à jour de sécurité importante**, à effectuer dès que possible (voir « Sécurité » ci-dessous).  
+
+  
+# Version du 10/12/2026  
+
+  - Logs : les erreurs de connexion passagères au démarrage ou au redémarrage de la machine ne s'affichent plus (une erreur n'est remontée que si l'API reste injoignable plus de 5 minutes)  
+  - Envoi de fichier : un fichier introuvable ou vide est maintenant signalé en erreur.  
+  - Possibilité d'envoyer à plusieurs destinataires ou groupes via le bloc code.  
+  
+# Version du 06/12/2026  
 
 ## Actions à faire après la mise à jour
   1. **Relancer les dépendances** depuis la page de configuration du plugin. Elles ont changé : `ffmpeg` est ajouté (nécessaire pour l'envoi de flux RTSP), et les modules Node du démon sont allégés.
