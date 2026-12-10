@@ -122,7 +122,30 @@ En intéraction, on peut faire un système de Ask ou comme ceci:
 
 Votre déclencheur sera là votre commande de message reçu. Vous pouvez répondre dans la foulée à votre smartphone!  
 
+  
+## Envoi à plusieurs destinataires ou groupes  
 
+Pour un envoi à 2 numéros, utiliser la clé **recipients** et un tableau avec les numéros (vous pouvez aussi faire simplement une chaîne avec les numéros séparés par un point virgule, e.g: '+33600000001; +33600000002')  
+
+```php
+$cmd->execCmd(array(
+  'message'    => '**Alerte** : porte ouverte',
+  'recipients' => array('+33600000001', '+33600000002'),
+  'styled'     => 1
+));
+```
+Pour les groupes, il faut récupérer l'identifiant du groupe, trouvable par le petit bouton *copier* en face du groupe dans votre équipement.
+
+```php
+$groupe = "group.xxxxxxx";
+$cmd->execCmd(array(
+  'message'    => 'Alerte',
+  'file'       => '/var/www/html/tmp/capture.jpg'
+  'recipients' => array('+33600000001', '+33600000002', $groupe)
+));
+```
+
+  
 Voilà pour l'usage classique. On peut aller plus loin et bien sûr j'attends vos remontées si il y a des axes de développement ou améliorations.   
   
   
