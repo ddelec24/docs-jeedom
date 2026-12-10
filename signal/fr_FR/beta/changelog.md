@@ -15,7 +15,8 @@
 
   - Logs : les erreurs de connexion passagères au démarrage ou au redémarrage de la machine ne s'affichent plus (une erreur n'est remontée que si l'API reste injoignable plus de 5 minutes)  
   - Envoi de fichier : un fichier introuvable ou vide est maintenant signalé en erreur.  
-  - Possibilité d'envoyer à plusieurs destinataires ou groupes via le bloc code.  
+  - Possibilité d'envoyer à plusieurs destinataires ou groupes via le bloc code.
+  - Possibilité de récupérer l'identifiant des groupes depuis la page de l'équipement (utile en scénario)  
   
 # Version du 06/12/2026  
 
